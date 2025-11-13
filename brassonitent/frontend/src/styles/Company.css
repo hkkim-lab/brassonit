@@ -1,0 +1,177 @@
+.company {
+  width: 100%;
+}
+
+/* Page Header */
+.page-header {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: var(--white);
+  padding: 5rem 2rem 3rem;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+/* Company Intro */
+.company-intro {
+  padding: 5rem 0;
+  background-color: var(--white);
+}
+
+.intro-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+}
+
+.intro-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+/* Vision Section */
+.company-vision {
+  padding: 5rem 0;
+  background-color: var(--background);
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.vision-card {
+  background-color: var(--white);
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: var(--transition);
+}
+
+.vision-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.vision-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--highlight-color);
+}
+
+.vision-card p {
+  line-height: 1.8;
+  color: var(--text-light);
+}
+
+/* Values Section */
+.company-values {
+  padding: 5rem 0;
+  background-color: var(--white);
+}
+
+.values-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.value-item {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background-color: var(--background);
+  border-radius: 15px;
+  transition: var(--transition);
+}
+
+.value-item:hover {
+  background-color: var(--white);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.value-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--highlight-color);
+  min-width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.value-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.value-content p {
+  line-height: 1.8;
+  color: var(--text-light);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-header {
+    padding: 4rem 1rem 2rem;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .page-header p {
+    font-size: 1.1rem;
+  }
+
+  .company-intro {
+    padding: 3rem 0;
+  }
+
+  .intro-content h2 {
+    font-size: 2rem;
+  }
+
+  .intro-text {
+    font-size: 1rem;
+  }
+
+  .company-vision,
+  .company-values {
+    padding: 3rem 0;
+  }
+
+  .vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .value-number {
+    min-width: auto;
+  }
+}

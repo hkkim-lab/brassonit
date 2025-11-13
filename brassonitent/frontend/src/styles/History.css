@@ -1,0 +1,191 @@
+.history {
+  width: 100%;
+}
+
+/* Timeline Section */
+.timeline-section {
+  padding: 5rem 0;
+  background-color: var(--white);
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline-year {
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.year-label {
+  position: sticky;
+  top: 100px;
+  z-index: 10;
+  margin-bottom: 2rem;
+}
+
+.year-label h2 {
+  display: inline-block;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--highlight-color);
+  background-color: var(--white);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.year-items {
+  position: relative;
+  padding-left: 3rem;
+  border-left: 3px solid var(--highlight-color);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 2rem;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -2.15rem;
+  top: 0.5rem;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--highlight-color);
+  border: 3px solid var(--white);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--highlight-color);
+}
+
+.timeline-content {
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: var(--transition);
+}
+
+.timeline-content:hover {
+  background-color: var(--white);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transform: translateX(10px);
+}
+
+.timeline-month {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--highlight-color);
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.timeline-text {
+  color: var(--text-color);
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* Achievements Section */
+.achievements {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--secondary-color) 100%);
+  color: var(--white);
+}
+
+.achievements .section-title {
+  color: var(--white);
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.achievement-card {
+  text-align: center;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: var(--transition);
+}
+
+.achievement-card:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-10px);
+}
+
+.achievement-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--highlight-color);
+  margin-bottom: 0.5rem;
+}
+
+.achievement-label {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .timeline-section {
+    padding: 3rem 0;
+  }
+
+  .year-label {
+    top: 90px;
+  }
+
+  .year-label h2 {
+    font-size: 2rem;
+    padding: 0.3rem 1rem;
+  }
+
+  .year-items {
+    padding-left: 2rem;
+  }
+
+  .timeline-item {
+    padding-left: 1.5rem;
+  }
+
+  .timeline-marker {
+    left: -1.65rem;
+    width: 0.8rem;
+    height: 0.8rem;
+  }
+
+  .timeline-content {
+    padding: 1rem;
+  }
+
+  .timeline-month {
+    font-size: 1rem;
+  }
+
+  .timeline-text {
+    font-size: 1rem;
+  }
+
+  .achievements {
+    padding: 3rem 0;
+  }
+
+  .achievement-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .achievement-number {
+    font-size: 2rem;
+  }
+
+  .achievement-label {
+    font-size: 0.9rem;
+  }
+}
